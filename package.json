@@ -1,0 +1,18 @@
+{
+  "name": "agrocontrol-web",
+  "version": "0.1.0",
+  "description": "AgroControl IFCE - backend (MQTT + REST + WebSocket) e dashboard web do MVP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "broker": "node broker.js",
+    "simulador": "node simulador.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "express": "^4.19.2",
+    "mqtt": "^5.10.1",
+    "ws": "^8.18.0"
+  }
+}
