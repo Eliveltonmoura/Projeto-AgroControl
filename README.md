@@ -1,4 +1,4 @@
-# AgroControl IFCE — Backend e Dashboard (MVP)
+# AgroControl
 
 Recebe as leituras do ESP32 por MQTT, mostra no navegador em tempo real e permite ligar e desligar a válvula (modo manual) ou irrigar automaticamente (máx. 30 s por acionamento).
 
